@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <parameter name="browserName" value="Safari"/>
+    <parameter name="url" value="http://leaftaps.com/opentaps/control/main"/>
+    <classes>
+      <class name="com.QuantumNova.selenium.runner.TC_001LoginTest">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="selectDataPath"/>
+          <include name="postCondition"/>
+          <include name="runLoginTest"/>
+          <include name="testCaseDeatils"/>
+          <include name="tearDownClass"/>
+          <include name="preCondition"/>
+          <include name="startReport"/>
+          <include name="stopReport"/>
+        </methods>
+      </class> <!-- com.QuantumNova.selenium.runner.TC_001LoginTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

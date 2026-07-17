@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
+    <classes>
+      <class name="com.QuantumNova.selenium.runner.TC_001LoginTest">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="selectDataPath"/>
+          <include name="runLoginTest"/>
+          <include name="postCondition"/>
+          <include name="testCaseDeatils"/>
+          <include name="tearDownClass"/>
+          <include name="startReport"/>
+          <include name="preCondition"/>
+          <include name="stopReport"/>
+        </methods>
+      </class> <!-- com.QuantumNova.selenium.runner.TC_001LoginTest -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->
